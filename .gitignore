@@ -1,0 +1,26 @@
+-- Project Generated Files ---
+
+Ignore the large trained model file (recreated by model_training.py)
+
+face_emotionModel.h5
+
+Ignore the SQLite database file (recreated by app.py)
+
+database.db
+
+Ignore the folder where uploaded images are stored
+
+uploads/
+
+--- Python Environment and Cache ---
+
+pycache/
+*.pyc
+
+--- Large Datasets (Optional, but recommended if they exceed 50MB) ---
+
+If you are storing fer2013.csv directly, consider using Git LFS for it.
+
+If you decide to ignore the CSV file completely:
+
+fer2013.csv
